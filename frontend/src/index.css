@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-dark-primary text-text-primary;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+      'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+      sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  
+  #root {
+    @apply min-h-screen;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply px-4 py-2 rounded-lg font-medium transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-accent focus:ring-offset-2 focus:ring-offset-dark-primary;
+  }
+  
+  .btn-primary {
+    @apply bg-accent text-white hover:bg-opacity-90;
+  }
+  
+  .btn-secondary {
+    @apply bg-dark-card text-text-primary hover:bg-opacity-80;
+  }
+  
+  .btn-danger {
+    @apply bg-danger text-white hover:bg-opacity-90;
+  }
+  
+  .input {
+    @apply w-full px-4 py-2 bg-dark-card border border-dark-secondary rounded-lg text-text-primary placeholder-text-secondary focus:outline-none focus:ring-2 focus:ring-accent focus:border-transparent transition-all duration-200;
+  }
+  
+  .card {
+    @apply bg-dark-card rounded-lg p-6 shadow-lg;
+  }
+  
+  .badge {
+    @apply px-2 py-1 text-xs font-medium rounded-full;
+  }
+  
+  .badge-low {
+    @apply bg-green-500/20 text-green-400;
+  }
+  
+  .badge-medium {
+    @apply bg-yellow-500/20 text-yellow-400;
+  }
+  
+  .badge-high {
+    @apply bg-orange-500/20 text-orange-400;
+  }
+  
+  .badge-urgent {
+    @apply bg-red-500/20 text-red-400;
+  }
+  
+  .badge-todo {
+    @apply bg-gray-500/20 text-gray-400;
+  }
+  
+  .badge-in-progress {
+    @apply bg-blue-500/20 text-blue-400;
+  }
+  
+  .badge-completed {
+    @apply bg-success/20 text-success;
+  }
+}
